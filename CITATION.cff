@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this software and the accompanying manuscript when using this code."
+title: "Reproducibility code for Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory"
+authors:
+  - family-names: "Gao"
+    given-names: "Zhiwei"
+  - family-names: "Chen"
+    given-names: "Yuan"
+  - family-names: "Karniadakis"
+    given-names: "George Em"
+
+repository-code: "https://github.com/gaozhiweiPHD/hybrid-attention-dynamics"

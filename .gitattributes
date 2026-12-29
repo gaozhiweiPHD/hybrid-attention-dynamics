@@ -1,0 +1,2 @@
+# Preserve the byte-for-byte original experimental CSV files.
+*.csv -text

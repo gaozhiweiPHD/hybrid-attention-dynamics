@@ -1,0 +1,16 @@
+transformerpp-2.7b
+0 3.81947 0.70977 0.07982
+8 1.86229 0.1345 0.74939
+16 2.03151 0.14436 0.76418
+24 1.94045 0.13869 0.74895
+32 2.28739 0.15962 0.79137
+mamba2attn-2.7b
+0 3.84151 0.61375 0.10315
+16 2.64002 0.22294 0.54602
+32 3.01482 0.24478 0.57951
+48 2.39327 0.18784 0.6281
+64 3.41357 0.2473 0.75017
+0.75 s2 level wins 16 change wins 16 median paired change 0.55148
+0.75 ratio level wins 16 change wins 16 median paired change 0.14647
+1 s2 level wins 16 change wins 16 median paired change 1.07044
+1 ratio level wins 16 change wins 16 median paired change 0.1746

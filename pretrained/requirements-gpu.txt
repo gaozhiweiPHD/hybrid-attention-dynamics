@@ -1,0 +1,11 @@
+# Original Oscar environment: Python 3.10, CUDA 12.1-compatible PyTorch build.
+# Install torch 2.4.0+cu121 first from https://download.pytorch.org/whl/cu121 .
+# mamba-ssm and flash-attn require compatible CUDA/C++ ABI builds.
+mamba-ssm==2.2.4
+flash-attn==2.7.4.post1
+transformers==4.46.3
+tokenizers==0.20.3
+einops==0.8.2
+numpy==1.25.0
+matplotlib==3.8.4
+scipy==1.13.0
